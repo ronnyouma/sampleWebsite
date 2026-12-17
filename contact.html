@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Me</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="hero">
+            <h1>RONNY OUMA</h1>
+            <nav class="navbar">
+                <ul class ="nav-links">
+
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <main class="homepage">
+            <section class="contact">
+                <div class="form">
+                    <h2>Fill the form below to contact me:</h2>
+                    <form action="mailto:ronny.ouma@student.moringaschool.com" method="post" enctype="text/plain">
+                        <label for="name">Name:</label><br>
+                        <input type="text" id="name" name="name" required><br><br>
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="email" required><br><br>
+                        <label for="subject">Subject:</label><br>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="support">Support Request</option>
+                        </select><br><br>
+                        <label for="message">Message:</label><br>
+                        <textarea id="message" name="message" required></textarea><br>
+                        <br>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </section><br>
+        </main>
+        <div class="close">
+
+            <footer>
+                <address>
+                        written by <a href="mailto:ronny.ouma@student.moringaschool.com">Ronny Ouma</a><br>
+                        Phone: <a href="tel:+254799134637">+254 799 134 637</a>
+
+                </address>
+                <p>&copy; 2026 My Website. <em>Moringa Software Engineering class.</em> All rights reserved.</p>
+            </footer>
+        </div>
+    </body>
+
+
+</html>
